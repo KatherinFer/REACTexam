@@ -1,0 +1,25 @@
+.navbar {
+    background-color: bisque;
+    padding: 15px;
+    text-align: center;
+    margin:5px;
+    margin-right: 60%;
+    display: flex;
+}
+.navbar h1 {
+    
+    padding: 10px;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 30px;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    margin-left: 25%;
+}
+li a {
+    text-decoration: none;
+    font-size: 20px;
+}
